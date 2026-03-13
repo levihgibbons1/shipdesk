@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npx shadcn@latest init -d 2>&1)"
+    ]
+  }
+}
