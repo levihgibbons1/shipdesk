@@ -122,6 +122,8 @@
   }
   body {
     @apply bg-background text-foreground;
+    background-color: #0f1117;
+    color: #e2e8f0;
   }
   html {
     @apply font-sans;

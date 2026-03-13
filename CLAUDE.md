@@ -281,7 +281,12 @@ Always run `npm run build` and `npm run lint` before marking any phase complete.
 ---
 
 ## Current Status
-- Phase: A (Setup)
-- Completed: Nothing yet
-- In Progress: Initial project setup
+- Phase: D complete
+- Completed: A (Setup), B (Database), C (Auth), D (Layout & Sidebar)
+- In Progress: E (Project System)
 - Blocked: Nothing
+
+## Next.js 16 Notes
+- Use `proxy.ts` (not `middleware.ts`) — Next.js 16 renamed the convention
+- Export function must be named `proxy` (not `middleware`)
+- Supabase server client in `lib/supabase/server.ts` is async (awaits cookies())

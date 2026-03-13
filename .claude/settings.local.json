@@ -2,7 +2,17 @@
   "permissions": {
     "allow": [
       "Bash(npm install:*)",
-      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npx shadcn@latest init -d 2>&1)"
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npx shadcn@latest init -d 2>&1)",
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npm run build 2>&1)",
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npm run lint 2>&1)",
+      "mcp__plugin_supabase_supabase__list_projects",
+      "mcp__plugin_supabase_supabase__apply_migration",
+      "mcp__plugin_supabase_supabase__list_tables",
+      "mcp__plugin_supabase_supabase__execute_sql",
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npx shadcn@latest add input label card -y 2>&1)",
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npx shadcn@latest add separator avatar dropdown-menu -y 2>&1)",
+      "Bash(cd C:/Users/Levi/Desktop/shipdesk && npx shadcn@latest add separator avatar dropdown-menu --overwrite -y 2>&1)",
+      "mcp__plugin_supabase_supabase__get_logs"
     ]
   }
 }
